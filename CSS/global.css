@@ -163,6 +163,12 @@ site-footer {
     gap: 27px;
 }
 
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
 .footer-social-link,
 .footer-social-link img {
     display: block;
