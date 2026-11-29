@@ -131,9 +131,29 @@ site-footer {
     text-transform: lowercase;
 }
 
+.footer-nav-link {
+    transition: color 0.3s ease;
+}
+
+.footer-nav-link:hover {
+    color: var(--light-coral);
+}
+
+.footer-nav-link:active {
+    color: var(--rapture-blue);
+}
+
 .footer-address {
     font-style: normal;
     opacity: 0.6;
+}
+
+.footer-phone {
+    transition: color 0.3s ease;
+}
+
+.footer-phone:hover {
+    color: var(--light-coral);
 }
 
 .footer-meta {
@@ -143,15 +163,17 @@ site-footer {
     gap: 27px;
 }
 
-.footer-social {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-
 .footer-social-link,
 .footer-social-link img {
     display: block;
+}
+
+.footer-social-link:hover {
+    background-color: var(--light-coral);
+}
+
+.footer-social-link:active {
+    background-color: var(--rapture-blue);
 }
 
 .footer-copyright {
