@@ -16,24 +16,31 @@ class SiteFooter extends HTMLElement {
             </div>
 
             <address class="footer-address">
-                <p>Gedimino pr. 9</p>
-                <p>LT-01103 Vilnius, Lithuania</p>
-                <p>Call Us : <a class="footer-phone" href="tel:+37052123456">+370 5 212 3456</a></p>
+                <p>987&nbsp; Hillcrest Lane</p>
+                <p>Irvine, CA</p>
+                <p>California 92714</p>
+                <p>Call Us : <a class="footer-phone" href="tel:+19498337432">949-833-7432</a></p>
             </address>
 
             <div class="footer-meta">
                 <ul class="footer-social">
                     <li>
-                        <a class="footer-social-link footer-social-facebook" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Facebook"></a>
+                        <a class="footer-social-link" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Facebook">
+                            <img src="./assets/icons/facebook.svg" alt="" width="24" height="24">
+                        </a>
                     </li>
                     <li>
-                        <a class="footer-social-link footer-social-pinterest" href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Pinterest"></a>
+                        <a class="footer-social-link" href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Pinterest">
+                            <img src="./assets/icons/pinterest.svg" alt="" width="24" height="24">
+                        </a>
                     </li>
                     <li>
-                        <a class="footer-social-link footer-social-twitter" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Twitter"></a>
+                        <a class="footer-social-link" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="myteam on Twitter">
+                            <img src="./assets/icons/twitter.svg" alt="" width="24" height="20">
+                        </a>
                     </li>
                 </ul>
-                <p class="footer-copyright">Copyright 2026. All Rights Reserved</p>
+                <p class="footer-copyright">Copyright 2020. All Rights Reserved</p>
             </div>
         </footer>
         `;

@@ -149,29 +149,9 @@ site-footer {
     gap: 16px;
 }
 
-.footer-social-link {
+.footer-social-link,
+.footer-social-link img {
     display: block;
-    width: 24px;
-    height: 24px;
-    background-color: var(--white);
-    mask: center / contain no-repeat;
-    -webkit-mask: center / contain no-repeat;
-}
-
-.footer-social-facebook {
-    mask-image: url("../assets/icons/facebook.svg");
-    -webkit-mask-image: url("../assets/icons/facebook.svg");
-}
-
-.footer-social-pinterest {
-    mask-image: url("../assets/icons/pinterest.svg");
-    -webkit-mask-image: url("../assets/icons/pinterest.svg");
-}
-
-.footer-social-twitter {
-    height: 20px;
-    mask-image: url("../assets/icons/twitter.svg");
-    -webkit-mask-image: url("../assets/icons/twitter.svg");
 }
 
 .footer-copyright {
