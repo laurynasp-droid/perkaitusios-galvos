@@ -59,6 +59,12 @@ body {
     color: var(--dark-green);
 }
 
+.navigation .contact-link:active {
+    background-color: var(--rapture-blue);
+    border-color: var(--rapture-blue);
+    color: var(--dark-green);
+}
+
 .navigation .links a:hover {
     color: var(--light-coral);
 }
