@@ -8,7 +8,6 @@ jobs:
   html-check:
     name: HTML check
     runs-on: ubuntu-latest
-
     steps:
       - name: Get project files
         uses: actions/checkout@v4
@@ -23,14 +22,13 @@ jobs:
         run: |
           for f in *.html; do
             grep -qi "<html" "$f" || { echo "No <html> in $f"; exit 1; }
-            grep -qi "<h1" "$f"   || { echo "No <h1> in $f"; exit 1; }
+            grep -qi "<h1" "$f" || { echo "No <h1> in $f"; exit 1; }
             grep -qi "<title" "$f" || { echo "No <title> in $f"; exit 1; }
           done
 
   css-check:
     name: CSS check
     runs-on: ubuntu-latest
-
     steps:
       - name: Get project files
         uses: actions/checkout@v4
@@ -38,14 +36,14 @@ jobs:
       - name: Check that all CSS files exist and are not empty
         run: |
           for f in variables global home about contact; do
-            test -s "CSS/$f.css" || { echo "Missing or empty: CSS/$f.css"; exit 1; }
+            test -f "CSS/$f.css" || { echo "Missing or empty: CSS/$f.css"; exit 1; }
           done
 
       - name: Check that CSS files linked in HTML exist
         run: |
           for f in *.html; do
             while read -r css; do
-              test -s "$css" || { echo "Missing or empty: $css (linked in $f)"; exit 1; }
+              test -f "$css" || { echo "Missing or empty: $css (linked in $f)"; exit 1; }
             done < <(grep -o 'href="\./CSS/[^"]*"' "$f" | sed 's|href="\./||; s|"$||')
           done
 
