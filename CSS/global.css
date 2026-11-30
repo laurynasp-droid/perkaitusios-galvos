@@ -183,5 +183,6 @@ site-footer {
 }
 
 .footer-copyright {
+    font-size: var(--font-size-body1);
     opacity: 0.6;
 }
