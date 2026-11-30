@@ -4,11 +4,13 @@
     flex-direction: column;
     gap: 3.5rem;
     text-align: center;
+    position: relative;
 }
 
 .testimonials h2 {
     margin-top: 8.75rem;
-    padding-inline: 5.56rem;
+    width: 58.25rem;
+    align-self: center;
 }
 
 .testimonial-container {
@@ -17,6 +19,7 @@
     margin-inline: 10.31rem;
     grid-template-columns: 1fr 1fr 1fr;
     column-gap: 1.88rem;
+    margin-bottom: 8.75rem;
 }
 
 .testimonial-item {
@@ -39,4 +42,68 @@
     font-style: italic;
     font-weight: var(--font-weight-medium);
     font-size: 13px;
+}
+
+.testimonial-item blockquote::before {
+    content: "";
+    background-image: url("../assets/icons/quotes.svg");
+    background-repeat: no-repeat;
+    width: 4.1875rem;
+    height: 3.5rem;
+    position: absolute;
+    top: -2.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+article .role::after {
+    content: "";
+    width: 3.875rem;
+    height: 3.875rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+    justify-self: center;
+    margin-top: 2rem;
+}
+
+article:nth-child(1) > p::after {
+    background-image: url("../assets/icons/Oval1.png");
+}
+
+article:nth-child(2) > p::after {
+    background-image: url("../assets/icons/Oval2.png");
+}
+
+article:nth-child(3) > p::after {
+    background-image: url("../assets/icons/Oval3.png");
+}
+
+.testimonials::before {
+    content: "";
+    background-image: url("../assets/icons/group_icons.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 9.1875rem;
+    height: 6.25rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.testimonials::after {
+    content: "";
+    background-image: url("../assets/icons/group_icons2.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 12.5rem;
+    height: 12.5rem;
+    position: absolute;
+    bottom: -6.25rem;
+    right: 0;
+}
+
+.testimonials span {
+    color: var(--rapture-blue);
 }
