@@ -1,0 +1,42 @@
+.testimonials {
+    background-color: var(--deep-jungle-green);
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    text-align: center;
+}
+
+.testimonials h2 {
+    margin-top: 8.75rem;
+    padding-inline: 5.56rem;
+}
+
+.testimonial-container {
+    width: 69.375rem;
+    display: grid;
+    margin-inline: 10.31rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 1.88rem;
+}
+
+.testimonial-item {
+    display: grid;
+    grid-template-rows: auto auto auto;
+}
+
+.testimonial-item blockquote {
+    margin-bottom: 1.5rem;
+    position: relative;
+    isolation: isolate;
+    font-size: var(--font-size-body2);
+}
+
+.testimonial-item h3 {
+    color: var(--rapture-blue);
+}
+
+.role {
+    font-style: italic;
+    font-weight: var(--font-weight-medium);
+    font-size: 13px;
+}
