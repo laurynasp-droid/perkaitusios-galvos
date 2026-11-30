@@ -106,9 +106,43 @@
     grid-row: 1/3;
 }
 
+.feature-list article:nth-child(1)::before {
+    background-image: url("../assets/icons/Group_11.svg");
+}
+
+.feature-list article:nth-child(2)::before {
+    background-image: url("../assets/icons/Group_12.svg");
+}
+
+.feature-list article:nth-child(3)::before {
+    background-image: url("../assets/icons/Group_13.svg");
+}
+
 .feature-item h3 {
     grid-column: 2/2;
     grid-row: 1/1;
+}
+
+.feature-content::before {
+    content: "";
+    background-color: var(--light-coral);
+    width: 3.125rem;
+    height: 0.25rem;
+    position: absolute;
+    left: 0;
+    top: 8.75rem;
+}
+
+.features::after {
+    content: "";
+    background-image: url("../assets/images/Group_8.png");
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 12.5rem;
+    height: 15.25rem;
+    background-position: bottom right;
 }
 
 .feature-list h3 {
