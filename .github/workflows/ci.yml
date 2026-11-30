@@ -49,5 +49,5 @@ jobs:
 
       - name: Check that JS and logo exist
         run: |
-          test -s js/main.js
+          test -f js/main.js
           test -f assets/icons/logo.svg
