@@ -132,6 +132,14 @@
     background-image: url("../assets/icons/card_opened.png");
 }
 
+.director-item.active .director-button:hover {
+    background-image: url("../assets/icons/card_close.png");
+}
+
+.director-button:hover {
+    background-image: url("../assets/icons/button_hover.png");
+}
+
 .social-media-links a {
     background-color: var(--white);
     mask-size: contain;
@@ -149,4 +157,8 @@
     width: 1.25rem;
     height: 1.25rem;
     mask-image: url("../assets/icons/linkedin_logo.svg");
+}
+
+.social-media-links a:hover {
+    background-color: var(--light-coral);
 }
