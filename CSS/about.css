@@ -117,6 +117,7 @@
 
 .director-item.active {
     padding-top: 2.19rem;
+    background-color: var(--dark-green);
 }
 
 .social-media-links {
@@ -125,4 +126,27 @@
     justify-content: center;
     align-items: center;
     margin-top: 1.5rem;
+}
+
+.director-item.active .director-button {
+    background-image: url("../assets/icons/card_opened.png");
+}
+
+.social-media-links a {
+    background-color: var(--white);
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+
+.twitter-icon {
+    width: 1.5rem;
+    height: 1.219rem;
+    mask-image: url("../assets/icons/twitter_logo.svg");
+}
+
+.linkedin-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    mask-image: url("../assets/icons/linkedin_logo.svg");
 }
