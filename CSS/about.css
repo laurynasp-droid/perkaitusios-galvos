@@ -4,6 +4,31 @@
     gap: 4rem;
     flex-direction: column;
     padding-block: 8.75rem 10.5rem;
+    position: relative;
+}
+
+.directors::before {
+    content: "";
+    background-image: url("../assets/icons/decorative_element_directors.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 12.5rem;
+    height: 12.5rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.directors::after {
+    content: "";
+    background-image: url("../assets/icons/decorative_element_directors2.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 9.1875rem;
+    height: 6.25rem;
+    position: absolute;
+    bottom: 0;
+    right: 0;
 }
 
 .directors-container {
