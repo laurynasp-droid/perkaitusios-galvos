@@ -1,0 +1,94 @@
+.directors {
+    background-color: var(--deep-jungle-green);
+    display: flex;
+    gap: 4rem;
+    flex-direction: column;
+    padding-block: 8.75rem 10.5rem;
+}
+
+.directors-container {
+    max-width: 69.375rem;
+    width: calc(100% - 3rem);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 15.8125rem 15.8125rem;
+    text-align: center;
+    column-gap: 1.87rem;
+    row-gap: 4.75rem;
+}
+
+.directors h2 {
+    max-width: 57.5rem;
+    width: calc(100% - 3rem);
+    margin-inline: auto;
+    text-align: center;
+}
+
+.director-item {
+    background-color: var(--sacramento-state-green);
+    display: flex;
+    flex-direction: column;
+    padding-top: 2rem;
+    position: relative;
+}
+
+.director-item h3::before {
+    content: "";
+    background-size: contain;
+    width: 6rem;
+    height: 6rem;
+    display: block;
+    margin-inline: auto;
+    background-repeat: no-repeat;
+    margin-bottom: 1rem;
+}
+
+.directors-container article:nth-child(1) > h3::before {
+    background-image: url("../assets/icons/profile_pic1.png");
+}
+
+.directors-container article:nth-child(2) > h3::before {
+    background-image: url("../assets/icons/profile_pic2.png");
+}
+
+.directors-container article:nth-child(3) > h3::before {
+    background-image: url("../assets/icons/profile_pic3.png");
+}
+
+.directors-container article:nth-child(4) > h3::before {
+    background-image: url("../assets/icons/profile_pic4.png");
+}
+
+.directors-container article:nth-child(5) > h3::before {
+    background-image: url("../assets/icons/profile_pic5.png");
+}
+
+.directors-container article:nth-child(6) > h3::before {
+    background-image: url("../assets/icons/profile_pic5.png");
+}
+
+.directors-container article::after {
+    content: "";
+    background-image: url("../assets/icons/card_reveal.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: block;
+    position: absolute;
+    bottom: -1.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.directors h3 {
+    color: var(--rapture-blue);
+}
+
+.director-role {
+    line-height: var(--line-height-body2);
+    font-style: italic;
+    font-size: var(--font-size-body2);
+    font-weight: var(--font-weight-medium);
+}
