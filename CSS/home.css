@@ -62,7 +62,7 @@
     background-color: var(--deep-jungle-green);
     display: flex;
     flex-direction: column;
-    gap: 3.5rem;
+    gap: 5.75rem;
     text-align: center;
     position: relative;
 }
@@ -74,9 +74,10 @@
 }
 
 .testimonial-container {
-    width: 69.375rem;
+    width: calc(100% - 3rem);
+    max-width: 69.375rem;
     display: grid;
-    margin-inline: 10.31rem;
+    margin-inline: auto;
     grid-template-columns: 1fr 1fr 1fr;
     column-gap: 1.88rem;
     margin-bottom: 8.75rem;
@@ -92,6 +93,7 @@
     position: relative;
     isolation: isolate;
     font-size: var(--font-size-body2);
+    line-height: var(--line-height-body2);
 }
 
 .testimonial-item h3 {
@@ -102,6 +104,7 @@
     font-style: italic;
     font-weight: var(--font-weight-medium);
     font-size: 13px;
+    line-height: 1.125rem;
 }
 
 .testimonial-item blockquote::before {
