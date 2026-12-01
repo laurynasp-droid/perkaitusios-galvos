@@ -68,8 +68,7 @@
     background-image: url("../assets/icons/profile_pic5.png");
 }
 
-.directors-container article::after {
-    content: "";
+.director-button {
     background-image: url("../assets/icons/card_reveal.png");
     background-size: contain;
     background-repeat: no-repeat;
@@ -80,6 +79,9 @@
     bottom: -1.75rem;
     left: 50%;
     transform: translateX(-50%);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
 }
 
 .directors h3 {
@@ -91,4 +93,36 @@
     font-style: italic;
     font-size: var(--font-size-body2);
     font-weight: var(--font-weight-medium);
+}
+
+.director-details {
+    display: none;
+}
+
+.director-item.active .director-details {
+    display: block;
+}
+
+.director-item.active h3::before, .director-item.active .director-role {
+    display: none;
+}
+
+.director-item.active .director-details p {
+    max-width: 15.875rem;
+    margin-inline: auto;
+    margin-top: 0.5rem;
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height-body2);
+}
+
+.director-item.active {
+    padding-top: 2.19rem;
+}
+
+.social-media-links {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.5rem;
 }
