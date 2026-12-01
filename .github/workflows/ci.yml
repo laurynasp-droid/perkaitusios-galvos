@@ -8,29 +8,46 @@ jobs:
   html-check:
     name: HTML check
     runs-on: ubuntu-latest
-
     steps:
       - name: Get project files
         uses: actions/checkout@v4
 
-      - name: Check that index.html exists
-        run: test -f index.html
+      - name: Check that all pages exist
+        run: |
+          test -f index.html
+          test -f about.html
+          test -f contacts.html
 
-      - name: Check that HTML tag exists
-        run: grep -qi "<html" index.html
-
-      - name: Check that H1 exists
-        run: grep -qi "<h1" index.html
+      - name: Check that every page has html tag, h1 and title
+        run: |
+          for f in *.html; do
+            grep -qi "<html" "$f" || { echo "No <html> in $f"; exit 1; }
+            grep -qi "<h1" "$f" || { echo "No <h1> in $f"; exit 1; }
+            grep -qi "<title" "$f" || { echo "No <title> in $f"; exit 1; }
+          done
 
   css-check:
     name: CSS check
     runs-on: ubuntu-latest
-
     steps:
       - name: Get project files
         uses: actions/checkout@v4
 
-      - name: Check that about.css and variables.css exist
+      - name: Check that all CSS files exist and are not empty
         run: |
-          test -f CSS/about.css
-          test -f CSS/variables.css
+          for f in variables global home about contact; do
+            test -f "CSS/$f.css" || { echo "Missing or empty: CSS/$f.css"; exit 1; }
+          done
+
+      - name: Check that CSS files linked in HTML exist
+        run: |
+          for f in *.html; do
+            while read -r css; do
+              test -f "$css" || { echo "Missing or empty: $css (linked in $f)"; exit 1; }
+            done < <(grep -o 'href="\./CSS/[^"]*"' "$f" | sed 's|href="\./||; s|"$||')
+          done
+
+      - name: Check that JS and logo exist
+        run: |
+          test -f js/main.js
+          test -f assets/icons/logo.svg
