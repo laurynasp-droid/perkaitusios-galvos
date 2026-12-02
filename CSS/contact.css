@@ -1,0 +1,136 @@
+.contact-main {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 30px;
+    min-height: 668px;
+    padding: 120px max(116px, calc((100% - 1110px) / 2)) 114px;
+}
+
+/* The two rings are cropped at the right edge of the Figma frame. */
+.contact-main::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100px;
+    height: 226px;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 100.5px 100.5px,
+            transparent 32.5px, var(--light-coral) 33.5px 99.5px, transparent 100.5px)
+            bottom / 100px 201px no-repeat,
+        linear-gradient(var(--rapture-blue), var(--rapture-blue))
+            0.5px 0.5px / 43px 43px no-repeat,
+        radial-gradient(circle at 100.5px 100.5px,
+            transparent 32.5px, var(--sacramento-state-green) 33.5px 99.5px, transparent 100.5px)
+            top / 100px 201px no-repeat;
+}
+
+.contact-form {
+    display: grid;
+    gap: 24px;
+}
+
+.contact-field {
+    margin-inline: 2px -2px;
+}
+
+.contact-field label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.contact-field :is(input, textarea) {
+    display: block;
+    width: 100%;
+    height: 42px;
+    padding: 0 14px 16px;
+    border: 0;
+    border-bottom: 1px solid var(--white);
+    border-radius: 0;
+    background: transparent;
+    color: var(--white);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height-body2);
+    letter-spacing: -0.115px;
+}
+
+.contact-field textarea {
+    height: 84px;
+    resize: none;
+}
+
+.contact-field :is(input, textarea)::placeholder {
+    color: currentColor;
+    opacity: 0.6;
+}
+
+.contact-field :is(input, textarea):focus,
+.contact-field :is(input, textarea):not(:placeholder-shown) {
+    border-color: var(--rapture-blue);
+}
+
+.contact-field :is(input, textarea):focus {
+    outline: none;
+}
+
+.contact-field :is(input, textarea):user-invalid {
+    border-color: var(--light-coral);
+    color: var(--light-coral);
+}
+
+.contact-error {
+    display: none;
+    margin: 8px 0 -7px 14px;
+    color: var(--light-coral);
+    font-size: 10px;
+    font-weight: var(--font-weight-bold);
+    font-style: italic;
+    line-height: 13px;
+}
+
+.contact-field :user-invalid + .contact-error {
+    display: block;
+}
+
+.contact-error-email,
+input[type="email"]:not(:placeholder-shown) + .contact-error .contact-error-required {
+    display: none;
+}
+
+input[type="email"]:not(:placeholder-shown) + .contact-error .contact-error-email {
+    display: inline;
+}
+
+.contact-form button {
+    justify-self: start;
+    width: 123px;
+    height: 48px;
+    padding-bottom: 2px;
+    border: 2px solid var(--white);
+    border-radius: 24px;
+    background: var(--white);
+    color: var(--deep-jungle-green);
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    border-color: var(--rapture-blue);
+    background: var(--rapture-blue);
+}
+
+.contact-form button:active {
+    border-color: var(--rapture-blue);
+    background: var(--deep-jungle-green);
+    color: var(--white);
+}
+
+.contact-form button:focus-visible {
+    outline: 2px solid var(--rapture-blue);
+    outline-offset: 4px;
+}
