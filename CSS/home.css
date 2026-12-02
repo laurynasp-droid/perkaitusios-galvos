@@ -69,7 +69,7 @@
 
 .testimonials h2 {
     margin-top: 8.75rem;
-    width: 58.25rem;
+    max-width: 58.25rem;
     align-self: center;
 }
 
@@ -105,6 +105,7 @@
     font-weight: var(--font-weight-medium);
     font-size: 13px;
     line-height: 1.125rem;
+    margin-top: 0.125rem;
 }
 
 .testimonial-item blockquote::before {
@@ -128,7 +129,7 @@ article .role::after {
     background-size: cover;
     display: block;
     justify-self: center;
-    margin-top: 2rem;
+    margin-top: 2.69rem;
 }
 
 article:nth-child(1) > p::after {
