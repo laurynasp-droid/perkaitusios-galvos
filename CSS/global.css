@@ -88,6 +88,64 @@ button, input, textarea, select {
     font: inherit;
 }
 
+.cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 76px 24px;
+    background-color: var(--light-coral);
+    color: var(--sacramento-state-green);
+}
+
+.cta::before,
+.cta::after {
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    content: "";
+}
+
+.cta::before {
+    bottom: -100px;
+    width: 200px;
+    height: 200px;
+    border: 50px solid var(--sacramento-state-green);
+    border-radius: 50%;
+}
+
+.cta::after {
+    bottom: 56px;
+    width: 100px;
+    height: 44px;
+    background: repeating-linear-gradient(
+            to bottom,
+            var(--rapture-blue) 0 4px,
+            transparent 4px 8px
+    );
+}
+
+.cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 917px;
+    margin-inline: auto;
+}
+
+.cta-link {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 153px;
+    height: 48px;
+    border: 2px solid var(--sacramento-state-green);
+    border-radius: 24px;
+    color: inherit;
+    text-decoration: none;
+}
+
 /* Global footer */
 site-footer {
     display: block;
