@@ -191,3 +191,33 @@ site-footer {
     font-size: var(--font-size-body1);
     opacity: 0.6;
 }
+
+/* mobile version global CSS */
+@media (max-width: 767px) {
+    .navigation {
+        margin-top: 3rem;
+        margin-inline: 1.5rem;
+        position: relative;
+    }
+    
+    .logo {
+        width: 8rem;
+        height: 2rem;
+        margin-right: 0;
+    }
+
+    .navigation .links, .navigation .contact-link {
+        display: none;
+    }
+
+    .navigation::after {
+        content: "";
+        background-image: url("../assets/icons/burger_menu.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 1.25rem;
+        height: 1.0625rem;
+        position: absolute;
+        right: 0;
+    }
+}
