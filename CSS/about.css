@@ -187,3 +187,27 @@
 .social-media-links a:hover {
     background-color: var(--light-coral);
 }
+
+.clients {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    padding-block: 8.75rem;
+    background-color: var(--sacramento-state-green);
+    position: relative;
+}
+
+.clients h2 {
+    max-width: 57.5rem;
+}
+
+.clients::before {
+    content: "";
+    background-image: url("../assets/icons/decorative_icon.svg");
+    width: 12.5rem;
+    height: 12.5rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
