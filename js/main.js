@@ -48,3 +48,17 @@ class SiteFooter extends HTMLElement {
 }
 
 customElements.define("site-footer", SiteFooter);
+
+const hamburgerButton = document.getElementsByClassName("hamburger-button")[0];
+const closeBurgerMenu = document.getElementsByClassName("close-burger-menu")[0];
+const mobileNav = document.getElementsByClassName("mobile-nav")[0];
+
+hamburgerButton.addEventListener("click", ()=> {
+    mobileNav.classList.add("active");
+    hamburgerButton.setAttribute("aria-expanded", mobileNav.classList.contains("active"));
+});
+
+closeBurgerMenu.addEventListener("click", ()=> {
+    mobileNav.classList.remove("active");
+    hamburgerButton.setAttribute("aria-expanded", mobileNav.classList.contains("active"));
+});
