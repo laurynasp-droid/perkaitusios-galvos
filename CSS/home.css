@@ -57,3 +57,62 @@
 .hero-content h1 {
     padding-right: 1rem;
 }
+
+@media (max-width: 767px) {
+    .hero-content {
+        margin-inline: auto;
+        max-width: 20.4375rem;
+        width: calc(100% - 3rem);
+        display: flex;
+        flex-direction: column;
+        gap: 1.125rem;
+        align-items: center;
+        text-align: center;      
+    }
+
+    .hero-content h1 {
+        padding: 0;
+        padding-inline: 2.5rem;
+        width: 100%;
+        color: var(--white);
+        text-align: center;
+        font-size: 2.5rem;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 2.5rem;
+    }
+
+    .hero-content article {
+        display: block;
+        color: var(--white);
+        text-align: center;
+        font-size: var(--font-size-body2);
+        line-height: var(--line-height-body1);
+    }
+
+    .hero::before {
+        display: none;
+    }
+
+    .hero::after {
+        background-image: url("../assets/icons/mobile_hero_decoration.png");
+        position: absolute;
+        right: 0;
+        left: 0;
+        margin-inline: auto;
+        bottom: 11.47rem;
+        background-repeat: no-repeat;
+        background-position: center;
+        z-index: -1;
+        background-size: contain;
+        max-width: 100%;
+    }
+    .hero {
+        margin-top: 5rem;
+        padding-bottom: 12.31rem;
+    }
+
+    .hero-content article::before {
+        display: none;
+    }
+}
