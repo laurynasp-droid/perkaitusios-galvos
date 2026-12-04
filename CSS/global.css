@@ -130,12 +130,19 @@ button, input, textarea, select {
 }
 
 .cta-content {
+    position: relative;
+    z-index: 1;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-    max-width: 917px;
+    max-width: 1110px;
     margin-inline: auto;
+    padding-left: 150px;
+}
+
+.cta-content h2 {
+    min-width: 0;
 }
 
 .cta-link {
@@ -253,4 +260,22 @@ site-footer {
 .footer-copyright {
     font-size: var(--font-size-body1);
     opacity: 0.6;
+}
+
+@media (max-width: 1100px) {
+    .cta-content {
+        padding-left: 110px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cta {
+        padding: 76px 24px 120px;
+    }
+
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+        padding-left: 0;
+    }
 }
