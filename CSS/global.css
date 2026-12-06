@@ -158,6 +158,11 @@ button, input, textarea, select {
     text-decoration: none;
 }
 
+.cta-link:hover {
+    background-color: var(--sacramento-state-green);
+    color: var(--white);
+}
+
 /* Global footer */
 site-footer {
     display: block;
