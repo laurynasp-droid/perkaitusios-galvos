@@ -27,12 +27,24 @@
 
     <main class="contact-main">
         <!-- Contact info section -->
-         <section class="contact-info">
-            <h1>Contact</h1>
+        <section class="contact-info" aria-labelledby="contact-heading">
+            <h1 id="contact-heading">Contact</h1>
             <h2>Ask us about</h2>
-            <!-- needs 3 information rows with icons and description, upper left decorative element
-            color the h2 element as required -->
-         </section>
+            <ul class="contact-topics">
+                <li>
+                    <img src="./assets/icons/contact-talent.svg" alt="" width="72" height="72">
+                    <span>The quality of our talent network</span>
+                </li>
+                <li>
+                    <img src="./assets/icons/contact-software.svg" alt="" width="72" height="72">
+                    <span>Usage &amp; implementation of our software</span>
+                </li>
+                <li>
+                    <img src="./assets/icons/contact-innovation.svg" alt="" width="72" height="72">
+                    <span>How we help drive innovation</span>
+                </li>
+            </ul>
+        </section>
 
         <!-- Contact form -->
         <form class="contact-form" action="#" method="post">
