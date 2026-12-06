@@ -1,6 +1,7 @@
 .hero-content {
     max-width: 69.375rem;
-    margin-inline: 10.31rem;
+    width: calc(100% - 3rem);
+    margin-inline: auto;
     display: grid;
     grid-template-columns: 39.6875rem 27.8125rem;
     column-gap: 1.88rem;
@@ -65,7 +66,8 @@
 }
 .feature-content {
     max-width: 69.375rem;
-    margin-inline: 10.31rem;
+    width: calc(100% - 3rem);
+    margin-inline: auto;
     padding-top: 12.38rem;
     padding-bottom: 8.75rem;
     display: grid;
