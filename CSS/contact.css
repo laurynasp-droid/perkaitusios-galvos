@@ -1,3 +1,48 @@
+.contact-info {
+    position: relative;
+}
+
+.contact-main::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 4px;
+    inset-inline-start: 0;
+    width: 100px;
+    height: 200px;
+    background: url("../assets/icons/contact-decoration.svg") no-repeat;
+}
+
+.contact-info h1 {
+    font-size: var(--font-size-h1-small);
+    line-height: var(--line-height-h1-large);
+}
+
+.contact-info h2 {
+    margin-block-start: 16px;
+    color: var(--light-coral);
+    font-size: 32px;
+    line-height: 48px;
+}
+
+.contact-topics {
+    display: grid;
+    gap: 8px;
+    max-width: 540px;
+    margin-block-start: 32px;
+    list-style: none;
+    font-weight: var(--font-weight-bold);
+}
+
+.contact-topics li {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.contact-topics img {
+    flex-shrink: 0;
+}
+
 .contact-main {
     position: relative;
     display: grid;
